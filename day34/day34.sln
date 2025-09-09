@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "JWTTOKENS", "JWTTOKENS", "{488B38AD-8ECB-2040-6734-2D065164FC06}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "jwtAuthentication", "JWTTOKENS\jwtAuthentication\jwtAuthentication.csproj", "{F1B96057-DB7F-D8EB-88DA-0FA6387ACAFA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F1B96057-DB7F-D8EB-88DA-0FA6387ACAFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1B96057-DB7F-D8EB-88DA-0FA6387ACAFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1B96057-DB7F-D8EB-88DA-0FA6387ACAFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1B96057-DB7F-D8EB-88DA-0FA6387ACAFA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F1B96057-DB7F-D8EB-88DA-0FA6387ACAFA} = {488B38AD-8ECB-2040-6734-2D065164FC06}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {045BB779-52C4-487C-B7B9-7E226EA29E23}
+	EndGlobalSection
+EndGlobal
